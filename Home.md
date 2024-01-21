@@ -44,6 +44,7 @@ com
 |:lipstick: |     `:lipstick:`      |  `style`   |      코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우       |
 |:white_check_mark:| `:white_check_mark:` |   `test`   |   테스트 코드, 리팩토링 테스트 코드 추가   |
 |:rocket: | `:rocket:` |  `chore`   | 패키지 매니저 수정 (Dockerfile, gradle, sh, yml) |
+|: fire: | `: fire:` |  `delete`   | 코드/파일 삭제 |
 |:ambulance: | `:ambulance:` |    `!hotfix`     | 급하게 치명적인 버그를 고쳐야 하는 경우 |
 
 
